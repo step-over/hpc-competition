@@ -1,0 +1,12 @@
+network: 
+  version: 2  # Version Netplan
+  ethernets:  # Configurar interfaces Ethernet
+
+    enp1s0:   # Configuración de la primera placa de red (Internet)
+      dhcp4: true    # Pedir IP automáticamente mediante DHCP
+
+    enp2s0:   # Configuración de la segunda placa de red (cluster)
+      dhcp4: false
+      addresses:
+        - 192.168.100.10/24  
+        # Todos los 192.168.100.* pertenecen a la misma red

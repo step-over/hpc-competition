@@ -1,0 +1,11 @@
+<network>
+  <name>hpc-net</name>
+
+  <bridge name='virbr10'/>
+
+  <ip address='192.168.100.1' 
+      netmask='255.255.255.0'> 
+
+  <!-- Todos los que tengan 192.168.100.* están dentro de la misma red -->
+  </ip>
+</network>
